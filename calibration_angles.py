@@ -76,10 +76,6 @@ def envoyer_angles_compenses(angle_epaule, angle_coude, table_erreurs):
 
 if __name__ == "__main__":
     calibration_procedure()
-    # Après saisie manuelle dans calibration_donnees_X.txt,
-    # Effectue la lecture et compensation :
-    # tables_erreurs = calibration_configuration(CALIBRATION_FILE)
-    # angle_epaule, angle_coude = 45, 70  # exemple
-    # envoyer_angles_compenses(angle_epaule, angle_coude, tables_erreurs)
+    
 
 
